@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Animated Obsidian Cyan Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:38BDF8&height=205&section=header&text=Mahmood%20Ali&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20(BSSE)%20%E2%80%A2%20AI%20Automation%20%26%20Full-Stack%20Systems&descSize=17&descColor=38BDF8&descAlignY=60&animation=fadeIn" width="100%" alt="Mahmood Ali Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:161B22,100:38BDF8&height=205&section=header&text=Mahmood%20Ali&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Engineer%20(BSSE)%20%E2%80%A2%20AI%20Automation%20%26amp%3B%20Full-Stack%20Systems&descSize=17&descColor=38BDF8&descAlignY=60&animation=fadeIn" width="100%" alt="Mahmood Ali Header Banner" />
 
 <!-- Animated Typing Headline -->
 <a href="https://github.com/mahmoodaliofficial">
@@ -112,10 +112,6 @@ I architect **production backend systems, autonomous AI pipelines, and zero-late
 <br />
 
 <img src="https://streak-stats.demolab.com/?user=mahmoodaliofficial&background=0D1117&border=30363D&stroke=38BDF8&ring=38BDF8&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Streak Stats" />
-
-<br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mahmoodaliofficial&bg_color=0D1117&color=38BDF8&line=818CF8&point=10B981&area=true&hide_border=false&border_color=30363D" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
