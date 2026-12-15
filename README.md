@@ -102,28 +102,13 @@ I architect **production backend systems, autonomous AI pipelines, and zero-late
 
 ---
 
-### Live GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mahmoodaliofficial&show_icons=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=F8FAFC&border_color=30363D&hide_border=false" height="170" alt="Mahmood Ali GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahmoodaliofficial&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=F8FAFC&border_color=30363D&hide_border=false" height="170" alt="Most Used Languages" />
-
-<br />
-
-<img src="https://streak-stats.demolab.com/?user=mahmoodaliofficial&background=0D1117&border=30363D&stroke=38BDF8&ring=38BDF8&fire=10B981&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=94A3B8" alt="GitHub Streak Stats" />
-
-</div>
-
----
-
-### Contribution Snake
+### 3D Contribution Architecture
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahmoodaliofficial/mahmoodaliofficial/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mahmoodaliofficial/mahmoodaliofficial/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/mahmoodaliofficial/mahmoodaliofficial/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-obsidian-cyan-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-obsidian-cyan-light.svg" />
+    <img alt="3D Isometric Contribution Skyline" src="./profile-3d-contrib/profile-obsidian-cyan-dark.svg" width="100%" />
   </picture>
 </div>
 
