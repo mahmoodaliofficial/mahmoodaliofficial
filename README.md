@@ -4,11 +4,10 @@
 
 **Software Engineer (BSSE) • AI Automation & Full-Stack Developer**
 
-Building scalable FastAPI & Flask backends, multi-LLM integrations, autonomous outreach pipelines, and modern Next.js & Three.js web apps from Sargodha, Pakistan.
+Building scalable FastAPI & Flask backends, multi-LLM integrations, autonomous outreach pipelines, and modern Next.js & Three.js web apps.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fmahmoodaliofficial-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/mahmoodaliofficial)
 [![Email](https://img.shields.io/badge/Email-ma9930470%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ma9930470@gmail.com)
-[![Location](https://img.shields.io/badge/Location-Sargodha%2C_Pakistan-1F2937?style=for-the-badge)](#)
 
 </div>
 
@@ -29,6 +28,8 @@ Building scalable FastAPI & Flask backends, multi-LLM integrations, autonomous o
 | **AI Client-Hunting OS** | Autonomous Google Maps lead discovery, 4-layer email verification, AI outreach & IMAP reply brain | `Python` `Flask` `Playwright` `APScheduler` | [Repo](https://github.com/mahmoodaliofficial/client-hunting-os) |
 | **Pillora (پیلورا)** | Bilingual (EN/UR) Pakistan generic medicine & DRAP price transparency engine with bioequivalence matching & OCR | `Python` `OCR` `PWA` | [Repo](https://github.com/mahmoodaliofficial/pillora-pakistan-medicine-finder) • [Live](https://www.pillora.life/) |
 | **Swift-Tube** | Full-stack multi-platform media extraction & video/audio downloader with FFmpeg stream merging & GIF export | `TypeScript` `Next.js` `FastAPI` `Docker` | [Repo](https://github.com/mahmoodaliofficial/Swift-Tube) • [Live](https://swift-tube.vercel.app/) |
+| **Elite Logistics Dispatch TMS** | Local-first TMS with IndexedDB document vault, PDF.js Rate-Con parser, Three.js 3D freight globe & invoice PDF generator | `JavaScript` `IndexedDB` `Three.js` `Electron` | [Repo](https://github.com/mahmoodaliofficial/elite-logistics-dispatch-tms) |
+| **CineWave** | Netflix-style Universal Streaming Aggregator PWA indexing 28,000+ titles with 7-server failover & Network-First SW | `JavaScript` `PWA` `TMDB API` `Vercel` | [Repo](https://github.com/mahmoodaliofficial/cinewave) • [Live](https://cinewave-app-eight.vercel.app) |
 | **Elite Logistics Truck** | Interactive 3D WebGL freight & dispatch showcase with custom GLSL shaders and `truck.glb` model | `Three.js` `WebGL` `GLSL` `HTML5` | [Repo](https://github.com/mahmoodaliofficial/elite-logistics-truck) • [Live](https://mahmoodaliofficial.github.io/elite-logistics-truck/) |
 | **Job Resume Matching** | NLP semantic similarity engine comparing resumes and job descriptions across multiple ML models | `Python` `NLP` `Jupyter` | [Repo](https://github.com/mahmoodaliofficial/Job-Resume-Matching) |
 
